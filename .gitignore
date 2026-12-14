@@ -1,0 +1,29 @@
+# Maven build output
+target/
+
+# Compiled Java classes & logs
+*.class
+*.log
+
+# Sensitive database configuration
+src/main/resources/db.properties
+db.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# OS generated files
+.DS_Store
+Thumbs.db
